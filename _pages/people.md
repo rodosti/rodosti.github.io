@@ -107,6 +107,7 @@ Co-director:
 #### Universidad de Cádiz
 
 - Fall 2026, _Numerical Stability Analysis of Underwater Foil-like objects_: Ambroise Joulie and Timothée Fretin (École Navale).
+- Fall 2026, wind tunnel: Gabriel Peña Casal and David Benedicto Ribera Lopez.
 - Summer 2026, wind tunnel: Álvaro Pérez Márquez and Germán Camacho Pérez.
 
 #### University of Houston
