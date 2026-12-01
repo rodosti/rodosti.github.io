@@ -81,6 +81,9 @@ nav_order: 7
 
 Main director:
 
+- Luis Mateo Agullo, _Investigación sobre la transferencia de calor por convección en flujos con rotación_ (November 2026).
+- Francisco Cortes Garcia, _Convección interna en un dominio cilíndrico_ (November 2026).
+- Ana Rocio Gascon Perez, _Desarrollo y validación de un modelo computacional para el análisis aerodinámico de una hélice pequeña APC para vehículos no tripulados_ (October 2026).
 - Álvaro Fernández Lombardo, _Visualización y análisis comparativo de la interacción cilindro-vórtice mediante post-procesado de simulaciones numéricas directas_ (October 2026).
 - Anthony Bjorkelund Cabo, _Simulación de torres de viento en una habitación utilizando OpenFOAM_ (September 2026).
 - Javier Máximo Revuelto, _Estudio de la evacuación de calor en patios interiores mediante simulaciones CFD_ (September 2026).
